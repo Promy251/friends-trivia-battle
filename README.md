@@ -12,15 +12,6 @@ A two-player trivia game for fans of the TV show *Friends*. Take turns answering
  
 </div>
  
----
- 
-## Screenshots
- 
-| Start screen | Question | Results |
-|---|---|---|
-| <img src="screenshots/start.png" width="260"> | <img src="screenshots/question.png" width="260"> | <img src="screenshots/results.png" width="260"> |
- 
----
  
 ## Features
  
